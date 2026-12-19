@@ -1,4 +1,4 @@
-// Persistance (tauri-plugin-store → %APPDATA%/fr.desktopcat.app/settings.json).
+// Persistance (tauri-plugin-store → %APPDATA%/fr.pixelthecat.app/settings.json).
 import { load } from "@tauri-apps/plugin-store";
 import { defaultNeeds, type Needs } from "./cat/needs";
 import type { TreeSide } from "./world/tree";

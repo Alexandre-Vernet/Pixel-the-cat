@@ -1,4 +1,4 @@
-# 🐈 Desktop Cat — voici Pixel
+# 🐈 Pixel the Cat
 
 **Pixel est un petit chat roux en pixel art qui vit sur ton bureau Windows.**
 
@@ -53,7 +53,7 @@ Tout se règle par **clic droit sur le chat** ou par **l'icône du chat dans la 
 
 ## Installer l'application
 
-1. Récupère le fichier `Desktop Cat_0.1.0_x64-setup.exe` (voir plus bas comment le fabriquer).
+1. Récupère le fichier `Pixel the Cat_0.1.0_x64-setup.exe` (voir plus bas comment le fabriquer).
 2. Double-clique dessus. Pas besoin d'être administrateur.
 3. Windows affiche peut-être **« Windows a protégé votre ordinateur »** : c'est normal pour une application qui n'est pas signée par un éditeur payant. Clique sur **Informations complémentaires**, puis sur **Exécuter quand même**.
 4. Le chat apparaît au-dessus de la barre des tâches. 🎉
@@ -61,8 +61,8 @@ Tout se règle par **clic droit sur le chat** ou par **l'icône du chat dans la 
 Le fichier `.exe` est autonome : tu peux l'envoyer à n'importe qui sous **Windows 10 ou 11 (64 bits)**.
 
 - **Mettre à jour** : quitte le chat (icône près de l'horloge → Quitter), puis lance le nouvel installeur par-dessus l'ancien. Les réglages et les jauges sont conservés.
-- **Désinstaller** : Paramètres Windows → Applications → Applications installées → *Desktop Cat* → Désinstaller.
-- **Où sont les données** : `%APPDATA%\fr.desktopcat.app\settings.json` (réglages et jauges). Supprimer ce fichier remet le chat à zéro.
+- **Désinstaller** : Paramètres Windows → Applications → Applications installées → *Pixel the Cat* → Désinstaller.
+- **Où sont les données** : `%APPDATA%\fr.pixelthecat.app\settings.json` (réglages et jauges). Supprimer ce fichier remet le chat à zéro.
 
 ---
 
@@ -109,7 +109,7 @@ rustup default stable-msvc   # s'assure que Rust utilise le compilateur Microsof
 Ouvre un terminal **dans le dossier du projet** (celui qui contient ce README), puis lance :
 
 ```powershell
-cd chemin\vers\desktop-cat   # le dossier du projet
+cd chemin\vers\pixel-the-cat   # le dossier du projet
 npm install
 ```
 
@@ -144,7 +144,7 @@ npm run installer
 L'installeur se trouve ici :
 
 ```
-src-tauri\target\release\bundle\nsis\Desktop Cat_0.1.0_x64-setup.exe
+src-tauri\target\release\bundle\nsis\Pixel the Cat_0.1.0_x64-setup.exe
 ```
 
 C'est **ce fichier-là** qu'on installe ou qu'on partage. Pour ouvrir le dossier directement :
@@ -153,7 +153,7 @@ C'est **ce fichier-là** qu'on installe ou qu'on partage. Pour ouvrir le dossier
 explorer src-tauri\target\release\bundle\nsis
 ```
 
-> Le fichier `src-tauri\target\release\desktop-cat.exe` existe aussi. C'est le programme seul, sans installeur. Il fonctionne, mais ne crée ni raccourci ni entrée de désinstallation : préfère le `-setup.exe`.
+> Le fichier `src-tauri\target\release\pixel-the-cat.exe` existe aussi. C'est le programme seul, sans installeur. Il fonctionne, mais ne crée ni raccourci ni entrée de désinstallation : préfère le `-setup.exe`.
 
 ### Changer le numéro de version
 
@@ -162,7 +162,7 @@ Avant de fabriquer une nouvelle version, augmente le numéro (par ex. `0.1.0` �
 - `src-tauri/tauri.conf.json`
 - `src-tauri/Cargo.toml`
 
-Le nom de l'installeur suit automatiquement (`Desktop Cat_0.2.0_x64-setup.exe`).
+Le nom de l'installeur suit automatiquement (`Pixel the Cat_0.2.0_x64-setup.exe`).
 
 ### Dépannage
 

@@ -375,5 +375,5 @@ fn main() {
             Ok(())
         })
         .run(tauri::generate_context!())
-        .expect("erreur au lancement de Desktop Cat");
+        .expect("erreur au lancement de Pixel the Cat");
 }

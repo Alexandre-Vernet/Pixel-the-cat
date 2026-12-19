@@ -703,20 +703,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "desktop-cat"
-version = "1.0.0"
-dependencies = [
- "serde",
- "tauri",
- "tauri-build",
- "tauri-plugin-autostart",
- "tauri-plugin-global-shortcut",
- "tauri-plugin-single-instance",
- "tauri-plugin-store",
- "windows-sys 0.59.0",
-]
-
-[[package]]
 name = "digest"
 version = "0.11.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -2598,6 +2584,20 @@ dependencies = [
  "atomic-waker",
  "fastrand",
  "futures-io",
+]
+
+[[package]]
+name = "pixel-the-cat"
+version = "1.0.0"
+dependencies = [
+ "serde",
+ "tauri",
+ "tauri-build",
+ "tauri-plugin-autostart",
+ "tauri-plugin-global-shortcut",
+ "tauri-plugin-single-instance",
+ "tauri-plugin-store",
+ "windows-sys 0.59.0",
 ]
 
 [[package]]

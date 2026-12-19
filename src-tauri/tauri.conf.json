@@ -1,8 +1,8 @@
 {
   "$schema": "https://schema.tauri.app/config/2",
-  "productName": "Desktop Cat",
+  "productName": "Pixel the Cat",
   "version": "1.0.0",
-  "identifier": "fr.desktopcat.app",
+  "identifier": "fr.pixelthecat.app",
   "build": {
     "beforeDevCommand": "npm run dev",
     "devUrl": "http://localhost:1420",

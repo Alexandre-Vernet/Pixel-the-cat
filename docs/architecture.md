@@ -27,7 +27,7 @@ Le partage des rôles :
 ## 2. Arborescence
 
 ```
-desktop-cat/
+pixel-the-cat/
 ├─ index.html, bowl.html, laser.html, toy.html,
 │  tree.html, butterfly.html, bubble.html        ← une page par fenêtre
 ├─ assets/sprites/       ← cat / bowl / toy / tree : PNG + JSON (format Aseprite)
@@ -180,7 +180,7 @@ Au lancement, `applyAbsence` applique le temps écoulé depuis la dernière sess
 
 ## 10. Persistance
 
-`tauri-plugin-store` écrit dans `%APPDATA%\fr.desktopcat.app\settings.json`. On y trouve les réglages (taille, pelage, sons, volume, arbre), si la bulle d'accueil a été lue (`welcomed`), les jauges, la position horizontale et `lastSeen`. Le démarrage automatique est géré par `tauri-plugin-autostart`, et l'instance unique par `tauri-plugin-single-instance` : relancer l'application réaffiche simplement le chat.
+`tauri-plugin-store` écrit dans `%APPDATA%\fr.pixelthecat.app\settings.json`. On y trouve les réglages (taille, pelage, sons, volume, arbre), si la bulle d'accueil a été lue (`welcomed`), les jauges, la position horizontale et `lastSeen`. Le démarrage automatique est géré par `tauri-plugin-autostart`, et l'instance unique par `tauri-plugin-single-instance` : relancer l'application réaffiche simplement le chat.
 
 ## 11. Tests
 
